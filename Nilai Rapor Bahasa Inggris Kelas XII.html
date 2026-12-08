@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<title>Nilai Rapor Bahasa Inggris Kelas XII</title>
+<meta name="claude:search" content="Halaman pencarian nilai rapor mata pelajaran Bahasa Inggris untuk siswa kelas XII (XII.F6 sampai XII.F10). Siswa memasukkan NISN lalu halaman menampilkan nama, kelas, dan nilai rapor. Jika nilai kosong atau NISN tidak ada, muncul keterangan untuk menghubungi guru mata pelajaran. Tampilan bersih seperti kartu rapor, mendukung mode terang dan gelap.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#e9efed; --surface:#ffffff; --ink:#12302b; --muted:#566b66; --line:#c9d6d2;
+  --accent:#12302b; --accent-ink:#ffffff; --mark:#e3a921; --warn-bg:#fbeceb; --warn-ink:#8a2a21; --warn-line:#e7b9b4;
+  --track:#dbe5e2; --focus:#0b6b5c;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Public Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  color-scheme:light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px); padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1b19; --surface:#172725; --ink:#e6f0ed; --muted:#9db3ae; --line:#2b403c;
+    --accent:#e3a921; --accent-ink:#13201d; --mark:#e3a921; --warn-bg:#2d1a18; --warn-ink:#f3b8b1; --warn-line:#5a312d;
+    --track:#24373a; --focus:#7fd6c5; color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1b19; --surface:#172725; --ink:#e6f0ed; --muted:#9db3ae; --line:#2b403c;
+  --accent:#e3a921; --accent-ink:#13201d; --mark:#e3a921; --warn-bg:#2d1a18; --warn-ink:#f3b8b1; --warn-line:#5a312d;
+  --track:#24373a; --focus:#7fd6c5; color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.55;min-height:100vh}
+.wrap{max-width:620px;margin:0 auto;padding:40px 20px 56px}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(30px,7vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 12px}
+.lead{color:var(--muted);margin:0 0 28px;max-width:46ch}
+.search{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px}
+label{display:block;font-weight:600;margin-bottom:8px}
+.row{display:flex;gap:10px}
+input{flex:1;min-width:0;font:inherit;font-size:20px;letter-spacing:.06em;font-variant-numeric:tabular-nums;color:var(--ink);background:transparent;border:1.5px solid var(--line);border-radius:10px;padding:12px 14px}
+input::placeholder{color:var(--muted);opacity:.6;letter-spacing:.06em}
+input:focus-visible,button:focus-visible{outline:3px solid var(--focus);outline-offset:2px}
+button{font:inherit;font-weight:600;cursor:pointer;color:var(--accent-ink);background:var(--accent);border:0;border-radius:10px;padding:0 20px;min-height:50px}
+button:hover{filter:brightness(1.12)}
+.hint{color:var(--muted);font-size:14px;margin:10px 0 0}
+#out{margin-top:22px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.ident{padding:20px 20px 16px;border-bottom:1px solid var(--line)}
+.k{color:var(--muted);font-size:14px;margin:0 0 2px}
+.nama{font-family:var(--display);font-weight:700;font-size:clamp(22px,5.5vw,30px);line-height:1.15;margin:0 0 14px;overflow-wrap:anywhere}
+.kelas{font-weight:600;font-size:20px;margin:0}
+.score{padding:20px}
+.num{font-family:var(--display);font-weight:700;font-size:clamp(72px,22vw,112px);line-height:1;letter-spacing:-.04em;margin:2px 0 14px;font-variant-numeric:tabular-nums}
+.num small{font-size:.28em;font-weight:500;color:var(--muted);letter-spacing:0;margin-left:6px}
+.track{height:10px;border-radius:99px;background:var(--track);overflow:hidden}
+.fill{height:100%;width:0;background:var(--mark);border-radius:99px;transition:width .7s cubic-bezier(.2,.7,.2,1)}
+.scale{display:flex;justify-content:space-between;color:var(--muted);font-size:13px;margin-top:6px;font-variant-numeric:tabular-nums}
+.notice{background:var(--warn-bg);color:var(--warn-ink);border:1px solid var(--warn-line);border-radius:14px;padding:16px 18px;font-weight:500}
+.notice.inline{border-radius:0;border:0;border-top:0;margin:0}
+.foot{color:var(--muted);font-size:13px;margin-top:32px}
+@media (max-width:420px){.row{flex-direction:column}button{width:100%}}
+@media (prefers-reduced-motion:reduce){.fill{transition:none}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Nilai rapor Bahasa Inggris kelas XII</h1>
+  <p class="lead">Masukkan NISN untuk melihat nama, kelas, dan nilai rapor mata pelajaran Bahasa Inggris.</p>
+
+  <div class="search">
+    <label for="nisn">NISN</label>
+    <div class="row">
+      <input id="nisn" type="text" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="10 angka NISN">
+      <button id="go" type="button">Lihat nilai</button>
+    </div>
+    <p class="hint">NISN terdiri dari 10 angka, tertera di kartu pelajar atau rapor.</p>
+  </div>
+
+  <div id="out" aria-live="polite"></div>
+  <p class="foot" id="foot"></p>
+</main>
+<script>
+var DATA=[["0098675459","ADYA IBNU SOFYAN","XII.F10",88],["0099803183","AGNIA TSANI MAULIDA","XII.F10",93],["0092378415","AHMAD FADLAN RIYADI","XII.F10",87],["0085864537","AHMAD SYAHDAN BAIHAKI","XII.F10",88],["0096874997","ALINDA ARDELIA","XII.F10",90],["0084818969","ALIYA ALAWIAH","XII.F10",87],["0083629032","ANGGA ADI JAYA","XII.F10",86],["0093945282","ANTONIO HIDAYAT","XII.F10",null],["3089757031","ARDA RISMA","XII.F10",89],["0086648801","AZKIA NAZWA RAHMADANI","XII.F10",null],["0096915089","DEA SINTA","XII.F10",91],["0085076183","FADLIANSYAH AZFAR GHIFARI","XII.F10",89],["3104689090","FITRIYAH","XII.F10",null],["0092410196","JAENAL ABIDIN","XII.F10",91],["0095863138","KAMELIA ANGGRAENI","XII.F10",84],["0098894067","LINTANG ANGGRAENI","XII.F10",87],["0097960928","MUHAMMAD ARYA JATNIKA","XII.F10",89],["0095722062","MUHAMMAD FACHREZI","XII.F10",91],["0099746563","MUHAMMAD NAUFAL GHAISAN","XII.F10",88],["0091898568","MUHAMMAD OBI FATHULROHMAN","XII.F10",89],["3083982695","MUHAMMAD ROJI ROHMAT ASSA","XII.F10",null],["0098536872","MUHAMMAD SUANDA","XII.F10",null],["0081972051","NAYLA ANSARIA","XII.F10",84],["0092830592","NAZWA ARTIKA HUSNINA","XII.F10",91],["0092742274","PRADIPTA NANDINI","XII.F10",88],["3095034954","RANGGA","XII.F10",87],["0083467120","REGGI PRADITYA SAPUTRA","XII.F10",88],["0093627874","RIFDAH GHASSANI ADINDA","XII.F10",93],["0094953045","RIHANA SALSA SAPUTRI","XII.F10",89],["0081482555","RISKA RINDIANI","XII.F10",90],["0086283813","SAHDHAN DWIPA KURNIANTO","XII.F10",87],["0098099893","SELASIH JULIA PUTRI FERNANDA","XII.F10",93],["0089675891","SENDY ARGYANTO","XII.F10",89],["0091605308","SITA AZIZATUL ULYA","XII.F10",93],["0098572594","SITI NUR FATIMAH","XII.F10",88],["0088683844","SRI INDRIANI","XII.F10",null],["0087526126","ZAHRA AGUSTINA","XII.F10",87],["0104185342","AHMAD FAIRUZ ANNAAFI'","XII.F6",88],["0097860349","AHMAD HASBI PARDILLAH","XII.F6",84],["0086779451","ALDIEV SYALVINE BEBY ADHANI","XII.F6",92],["0081807935","ALYA SHELY PUTRI SUMITO","XII.F6",87],["0084836305","ANDI NADIA SALMA SALSABILAH","XII.F6",87],["0095595308","APRILA SATYADUIKA","XII.F6",88],["0082303076","ARYA PRATAMA SHILAH","XII.F6",85],["0094255232","AYU STANIYAH","XII.F6",91],["0083684374","DEWI RIZKA","XII.F6",88],["0099886580","FADLI BUDI PRATAMA","XII.F6",85],["0101661069","FATHIA AURA JUWITA DONIKA","XII.F6",89],["0083339123","GHINAA AUFAA NABIILAH","XII.F6",89],["0094931750","INDRI CARISSA","XII.F6",91],["3086362197","INTAN FITRIYANI","XII.F6",87],["0099755680","IRDHA NADHINA RAHMAN","XII.F6",91],["0087475904","JAHRA RAHMADANI","XII.F6",85],["0088926941","LIANI FIRCILIA","XII.F6",86],["0099700426","LOUIS TJHIN","XII.F6",92],["3103906308","M. GABRIELL  AKBAR","XII.F6",86],["0095192997","MAURA IZZATY SALAMY","XII.F6",93],["3090648587","MAYA INDIRA HARYANTI","XII.F6",91],["0086205513","MEGA TRIE AULIA","XII.F6",91],["0093941875","MOZAH SEIKHA","XII.F6",93],["0084697766","MUHAMAD NUH","XII.F6",89],["0092196450","MUHAMMAD FAQIH ARSYAD","XII.F6",91],["0097835860","MUHAMMAD LUTHFI NURRAHMAN","XII.F6",89],["0097310684","NABILAH KHILWAH KHOIRUNNISA","XII.F6",89],["0092731603","NIHAYATUL AMANAH","XII.F6",88],["0091857828","NIRINA SALSABEELA KURNIAWAN","XII.F6",91],["0099684065","RIZKI MAULANA","XII.F6",89],["0096822631","SALSABILAH EL MAWADDAH","XII.F6",89],["0097625026","SHAIKHAN NAZIF ALFARIZI","XII.F6",88],["0087706739","SHERIN AULIDA","XII.F6",85],["0093090907","SITI AULIA MAULIDAH","XII.F6",89],["3083324103","SITI FARKHATUN NUFUS","XII.F6",87],["0096578948","SITI SARIFAH","XII.F6",89],["3099614318","SRI UMMI HANI","XII.F6",87],["0089034898","TASKIAH ZALIANTI","XII.F6",87],["0089183236","AHMAD EKA RAMDANI","XII.F7",86],["0091127505","AISY HALAWAH","XII.F7",90],["0095318418","ALYA ZALIANTY ZAHRA","XII.F7",91],["0081249593","ANI MULYANI","XII.F7",89],["0091871746","ANISA NUR APRILIANI","XII.F7",90],["0085486252","DITA BELLA ANGGRAENI","XII.F7",88],["3082138111","EZRA FAIQ","XII.F7",86],["0091138279","HABLY ALFATIHIN","XII.F7",86],["3086806654","IFTITA ARIQOH","XII.F7",89],["0085325486","IIM QORIMAH","XII.F7",88],["0096301623","JA'FAR SODIQ","XII.F7",85],["0089347957","KAMILAH NURIL HAYYU SYIFA","XII.F7",87],["0098799648","KESYA EKA ASTALITA","XII.F7",89],["3098417075","KEYLA EDDYA WATTY","XII.F7",89],["0096701984","MARWAH","XII.F7",86],["0097476792","MUHAMMAD LUTHFI","XII.F7",85],["3086259916","MUHAMMAD RIZKY NUGRAHA","XII.F7",86],["0098108986","MYISHA FARRAS ADRINOFA","XII.F7",91],["3089713780","NABIL DARUL FARIS","XII.F7",91],["0097410122","NANANG SUMANTRI","XII.F7",87],["0098877912","NAZWA AULIA","XII.F7",89],["0086457911","NUR HAFIIZHOH","XII.F7",91],["3092514255","NURUL FATIN AZKIYAH","XII.F7",90],["0091087489","NURUL FIKRIYAH ZULFA AL KARIM","XII.F7",87],["0092056272","PUTRA DANU WIGUNA","XII.F7",91],["0099344712","QUINAISHA LAILA KHANSA","XII.F7",90],["0097295187","REVAND ZANDHAR LUTFI PRAYOGA","XII.F7",87],["3094114129","SATRIO NADA","XII.F7",87],["0086569949","SELPIA NOVITA SARI","XII.F7",85],["3082551724","SITI MAESAROH","XII.F7",85],["0099464986","SITI NURI MAULIDYA","XII.F7",87],["0094789474","SURYA AJI SAPUTRA","XII.F7",85],["0095989856","SYAFIRA SULISTIANTI","XII.F7",90],["0086701449","SYAHLAA BAITI","XII.F7",88],["0098649063","TRI SETYO NINGRUM","XII.F7",86],["0085663279","ULVIANA KHOIRUNNISA","XII.F7",88],["0098642497","ZELKHA SAID","XII.F7",85],["0098114467","ALICHIA DWI NURKHALIFAH","XII.F8",92],["0096537714","AYUNDAH LESTARI","XII.F8",86],["0084832521","AZKA RIFA AQILA","XII.F8",91],["0094332108","BRILLIANT JULIANO","XII.F8",92],["3089291029","ENDAH SAFIRA RAMADHANI","XII.F8",88],["0082298460","FAHDAH NURULFATIN","XII.F8",91],["0084494931","FAHIRA MADINATUZZAHRAH","XII.F8",92],["0084512069","FATUROHMAN NUR AGUNG","XII.F8",88],["0065674684","JASMINE MAULID NINGTYAS","XII.F8",91],["0093669745","JESSICA DWI TASSYA","XII.F8",90],["0094073845","KENZA VRINSIA PUTRI","XII.F8",88],["0097005597","LAKEISHA WIDAD KAMILAH","XII.F8",87],["0094810645","MAGMA MAHADIKA FAHREZI","XII.F8",88],["0093729642","MAYLAFA CAHYA NAFIRA","XII.F8",88],["3096729660","MOHAMMAD ALI HAIDAR","XII.F8",88],["0096551115","MONIKA AZAHRA","XII.F8",91],["0086030949","MUGHNI LABIB","XII.F8",87],["0102408297","MUHAMAD FARIZAL HAMMI","XII.F8",88],["0093368295","MUHAMAD NOVAL FEBRIAN","XII.F8",86],["0084950781","NABIL AGUSTIEN CLAUDIA","XII.F8",87],["0092162537","NAUFAL AQIL MUNAWIR","XII.F8",null],["3090582365","NAYARA AQILA ALWA DWI AHMAD","XII.F8",87],["3089901535","NAZWA AULIA SYIFA","XII.F8",92],["0086422786","NUR AZMI IBNU AFIF","XII.F8",87],["0095050662","PUTERA HAGIA NUGRAHA","XII.F8",91],["0085658078","RAISYA HIKMAH AR RIZIEQ","XII.F8",90],["0094871584","RENDI FIRMANSYAH","XII.F8",91],["0091658907","RISKA WIDYA HEVIYANA","XII.F8",87],["0093256231","ROJA GHAZIAH GHAISANI HANNANI","XII.F8",88],["0085440523","SABILA PUTRI","XII.F8",88],["0092773927","SEKAR KHOIRUNNISA","XII.F8",90],["0091568261","SHALSABILLA AZ-ZAHRA","XII.F8",88],["0086440594","SHEILA MARSYA","XII.F8",89],["0084639072","SULAIMAN SYAQIEB","XII.F8",92],["0089939601","SYIFA HANIFAH RIHHADATUL' AISYI","XII.F8",94],["0086489797","TALITHA SALSABILA","XII.F8",90],["0096800266","TITA FARHATU MAULIDIA","XII.F8",93],["0098144917","ZAFRAN AQEEL AZIZI AGUNG","XII.F8",null],["0083263829","ADELIA NUR HALIMAH","XII.F9",91],["0099592551","AHMAD AL GHAZALI","XII.F9",94],["3095537769","AHMAD FADLI RIYADI","XII.F9",86],["3093496211","AKHMAD ROFI","XII.F9",null],["0099267911","ALMIRA ANAYA PUTRI","XII.F9",92],["3088454307","ANGGUN ZAHRATUSSHOFA","XII.F9",90],["0091709160","ANINDIYA NIHAYATUL UDZMA","XII.F9",89],["0093195301","ARDHYA WIRAYUDRA RIADIN","XII.F9",89],["0083586621","AURELL ZALSABILA APRILIA","XII.F9",89],["0086074063","DANI SUSANTO","XII.F9",null],["0091943381","DHIYA UL ALAM","XII.F9",86],["0095106791","ELISA","XII.F9",87],["3086490509","ELSA","XII.F9",null],["0091713188","FABIAN DWIPAYANA","XII.F9",88],["0087384021","FAIRUZ NADHIR AMRULLAH","XII.F9",88],["3083375783","FATIKHA TUNNAJWA","XII.F9",86],["3084296180","FITRIYAH NUR SADIN","XII.F9",85],["0093045657","FRISCA MAULIDA RAHMA","XII.F9",93],["0092884924","KEISYA YANUAR DWINATA","XII.F9",91],["0082288365","LA'ALIYYA RAMADHANI ULYA","XII.F9",90],["0099578052","LUNA CASTRA","XII.F9",92],["0095333818","MAHESA ABE SASONO","XII.F9",91],["3100688008","MUHAMMAD HAFIQI ZAIDAN","XII.F9",88],["0096856713","MUHAMMAD SUANDI","XII.F9",null],["0099343397","NABILA PUTRI NURRAHMAH","XII.F9",87],["0098944166","NAILA HASNA FAUZIAH","XII.F9",94],["0085008588","NAZWA NURYANTI","XII.F9",90],["0087601083","NELI MAHMUDAH","XII.F9",null],["0093020789","PARIS ABDUL FAKIH","XII.F9",87],["0096386745","PUTRI NOVITA FATIMATUZZAHROH","XII.F9",86],["3091450131","REGA ADI SAPUTRA","XII.F9",null],["0082100496","SHIREN OKTAVIYANTI","XII.F9",null],["0074877142","SHYIFA NURLAELIYAH","XII.F9",87],["0098493123","SITI LAILATUL MARDIYAH","XII.F9",87],["0088307710","SITI ZHULFANI UMMY","XII.F9",87],["3081290154","SRI RAHAYU","XII.F9",85],["0093624791","TIARA LESTARI","XII.F9",null],["3097886345","ZAHRA NABILA","XII.F9",91]];
+var MSG="Nilai tidak ditemukan, silakan hubungi guru mata pelajaran yang bersangkutan.";
+var idx={};
+DATA.forEach(function(r){idx[r[0]]=r;});
+var out=document.getElementById("out"),inp=document.getElementById("nisn");
+document.getElementById("foot").textContent="Data "+DATA.length+" siswa dari kelas XII.F6 sampai XII.F10.";
+
+function el(tag,cls,text){var e=document.createElement(tag);if(cls)e.className=cls;if(text!==undefined)e.textContent=text;return e;}
+function notice(text,extra){var n=el("div","notice"+(extra||""),text);n.setAttribute("role","alert");return n;}
+
+function normalize(v){
+  v=String(v).replace(/\s+/g,"");
+  if(/^\d+$/.test(v)&&v.length<10){v=("0000000000"+v).slice(-10);}
+  return v;
+}
+function render(){
+  out.textContent="";
+  var raw=inp.value.trim();
+  if(!raw){out.appendChild(notice("Isi NISN terlebih dahulu."));inp.focus();return;}
+  var r=idx[normalize(raw)];
+  if(!r){out.appendChild(notice(MSG));return;}
+  var card=el("div","card");
+  var id=el("div","ident");
+  id.appendChild(el("p","k","Nama"));
+  id.appendChild(el("p","nama",r[1]));
+  id.appendChild(el("p","k","Kelas"));
+  id.appendChild(el("p","kelas",r[2]));
+  card.appendChild(id);
+  if(r[3]===null){
+    card.appendChild(notice(MSG," inline"));
+  }else{
+    var s=el("div","score");
+    s.appendChild(el("p","k","Nilai rapor"));
+    var n=el("p","num",String(r[3]));
+    n.appendChild(el("small","","dari 100"));
+    s.appendChild(n);
+    var t=el("div","track"),f=el("div","fill");
+    t.appendChild(f);s.appendChild(t);
+    var sc=el("div","scale");sc.appendChild(el("span","","0"));sc.appendChild(el("span","","100"));
+    s.appendChild(sc);
+    card.appendChild(s);
+    requestAnimationFrame(function(){requestAnimationFrame(function(){f.style.width=r[3]+"%";});});
+  }
+  out.appendChild(card);
+}
+document.getElementById("go").addEventListener("click",render);
+inp.addEventListener("keydown",function(e){if(e.key==="Enter")render();});
+inp.addEventListener("input",function(){inp.value=inp.value.replace(/[^0-9]/g,"");});
+</script>
+</body>
+</html>
